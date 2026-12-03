@@ -232,15 +232,15 @@
         <p class="role">Reinforcement Learning Researcher · B.Tech CSE '26, IIT Tirupati</p>
 
         <p class="bio">
-          I'm Dhanush, a reinforcement learning researcher and a 2026 B.Tech graduate in Computer Science
-          and Engineering from IIT Tirupati. As an undergraduate I worked with Dr. Ajin George Joseph on
+          I'm Dhanush, a 2026 B.Tech graduate in Computer Science
+          and Engineering from IIT Tirupati who have interest in Reinforcement Learing Research. As an undergraduate I worked with Dr. Ajin George Joseph on
           risk-sensitive and sequential decision-making problems. That work led to a co-authored paper in
           <em>IEEE Transactions on Neural Networks and Learning Systems</em> (TNNLS, 2026) and a paper under
           review at <em>IEEE JBHI</em> on CVaR-based risk-sensitive RL for closed-loop insulin delivery.
         </p>
         <p class="bio">
           I'm interested in RL from both the applied and the theoretical side. I like building agents that
-          behave safely and reliably in high-stakes settings like healthcare, and I'm increasingly drawn to
+          behave safely and reliably in high-stakes settings, and I'm increasingly drawn to
           the foundations underneath: how agents learn from experience, why algorithms converge (or don't),
           and what makes learning efficient and stable.
         </p>
@@ -297,24 +297,33 @@
               </tr>
               <tr>
                 <td>CIFAR-10</td><td>test error ↓</td>
-                <td class="num">—</td><td class="num ours">2.00%</td>
+                <td class="num">
+                  1.93% <small>(NAO, 200 GPU-days)</small><br />
+                  <!-- TODO: fill in NAO-V2's CIFAR-10 test error -->
+                  ?.??% <small>(NAO-V2, 1 GPU-day)</small>
+                </td>
+                <td class="num ours">2.00% <small>(2 GPU-days)</small></td>
               </tr>
               <tr>
                 <td>CIFAR-100 <small>(cell transferred)</small></td><td>test error ↓</td>
-                <td class="num">—</td><td class="num ours">14.48%</td>
+                <td class="num">14.75% <small>(NAO, 200 GPU-days)</small></td>
+                <td class="num ours">14.48% <small>(same cell, 2 GPU-days)</small></td>
               </tr>
               <tr>
                 <td>ImageNet <small>(cell transferred)</small></td><td>top-1 / top-5 error ↓</td>
-                <td class="num">—</td><td class="num ours">24.29% / 7.85%</td>
+                <td class="num">25.7% <small>(NAO, 200 GPU-days)</small></td>
+                <td class="num ours">24.29% / 7.85% <small>(same cell, 2 GPU-days)</small></td>
               </tr>
             </tbody>
           </table>
+
         </div>
         <p class="note">
-          One cell was searched on CIFAR-10 and transferred to CIFAR-100 and ImageNet. Each number is a
-          single run with one seed; model sizes differ from the published baselines, so the CIFAR/ImageNet
-          numbers are not a like-for-like comparison. Full logs and caveats are in the repository.
-        </p>
+  Search cost is the GPU-days spent on the architecture search. One cell was searched on CIFAR-10 and
+  transferred to CIFAR-100 and ImageNet. Each of our numbers is a single run with one seed, and model sizes
+  differ from the published NAO models. Full logs and caveats are in the repository.
+</p>
+
 
         <div class="card-actions">
           <a class="btn" href="https://github.com/cs22b053/Lora_rl_nas" target="_blank" rel="noopener">
