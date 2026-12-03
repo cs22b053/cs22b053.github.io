@@ -176,8 +176,6 @@
       <a class="brand" href="#top">Dhanush M</a>
       <a class="link" href="#projects">Current Projects</a>
       <a class="link" href="#publications">Publications</a>
-      <a class="link" href="#experience">Experience</a>
-      <a class="link" href="#education">Education</a>
       <a class="link" href="resume.pdf" target="_blank" rel="noopener">CV</a>
     </div>
   </nav>
@@ -232,15 +230,15 @@
         <p class="role">Reinforcement Learning Researcher · B.Tech CSE '26, IIT Tirupati</p>
 
         <p class="bio">
-          I'm Dhanush, a 2026 B.Tech graduate in Computer Science
-          and Engineering from IIT Tirupati who have interest in Reinforcement Learing Research. As an undergraduate I worked with Dr. Ajin George Joseph on
+          I'm Dhanush, a reinforcement learning researcher and a 2026 B.Tech graduate in Computer Science
+          and Engineering from IIT Tirupati. As an undergraduate I worked with Dr. Ajin George Joseph on
           risk-sensitive and sequential decision-making problems. That work led to a co-authored paper in
           <em>IEEE Transactions on Neural Networks and Learning Systems</em> (TNNLS, 2026) and a paper under
           review at <em>IEEE JBHI</em> on CVaR-based risk-sensitive RL for closed-loop insulin delivery.
         </p>
         <p class="bio">
           I'm interested in RL from both the applied and the theoretical side. I like building agents that
-          behave safely and reliably in high-stakes settings, and I'm increasingly drawn to
+          behave safely and reliably in high-stakes settings like healthcare, and I'm increasingly drawn to
           the foundations underneath: how agents learn from experience, why algorithms converge (or don't),
           and what makes learning efficient and stable.
         </p>
@@ -297,33 +295,24 @@
               </tr>
               <tr>
                 <td>CIFAR-10</td><td>test error ↓</td>
-                <td class="num">
-                  1.93% <small>(NAO, 200 GPU-days)</small><br />
-                  <!-- TODO: fill in NAO-V2's CIFAR-10 test error -->
-                  2.60% <small>(NAO-V2, 1 GPU-day)</small>
-                </td>
-                <td class="num ours">2.00% <small>(2 GPU-days)</small></td>
+                <td class="num">—</td><td class="num ours">2.00%</td>
               </tr>
               <tr>
                 <td>CIFAR-100 <small>(cell transferred)</small></td><td>test error ↓</td>
-                <td class="num">14.75% <small>(NAO, 200 GPU-days)</small></td>
-                <td class="num ours">14.48% <small>(same cell, 2 GPU-days)</small></td>
+                <td class="num">—</td><td class="num ours">14.48%</td>
               </tr>
               <tr>
                 <td>ImageNet <small>(cell transferred)</small></td><td>top-1 / top-5 error ↓</td>
-                <td class="num">25.7% <small>(NAO, 200 GPU-days)</small></td>
-                <td class="num ours">24.29% / 7.85% <small>(same cell, 2 GPU-days)</small></td>
+                <td class="num">—</td><td class="num ours">24.29% / 7.85%</td>
               </tr>
             </tbody>
           </table>
-
         </div>
         <p class="note">
-  Search cost is the GPU-days spent on the architecture search. One cell was searched on CIFAR-10 and
-  transferred to CIFAR-100 and ImageNet. Each of our numbers is a single run with one seed, and model sizes
-  differ from the published NAO models. Full logs and caveats are in the repository.
-</p>
-
+          One cell was searched on CIFAR-10 and transferred to CIFAR-100 and ImageNet. Each number is a
+          single run with one seed; model sizes differ from the published baselines, so the CIFAR/ImageNet
+          numbers are not a like-for-like comparison. Full logs and caveats are in the repository.
+        </p>
 
         <div class="card-actions">
           <a class="btn" href="https://github.com/cs22b053/Lora_rl_nas" target="_blank" rel="noopener">
@@ -410,63 +399,6 @@
           · <a href="https://github.com/cs22b053/Lora_rl_nas" target="_blank" rel="noopener">Code</a>
         </div>
       </div>
-    </section>
-
-    <!-- ================= EXPERIENCE ================= -->
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Teaching Assistant, Operating Systems Lab</span>
-          <span class="entry-date">Jan 2026 – May 2026</span>
-        </div>
-        <div class="entry-sub">Department of Computer Science and Engineering, IIT Tirupati</div>
-        <ul>
-          <li>Conducted weekly lab sessions on process management, CPU scheduling, synchronization, and memory management.</li>
-          <li>Helped students debug systems programs (system calls, threads, IPC) and evaluated lab assignments.</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Machine Learning Research Intern</span>
-          <span class="entry-date">Dec 2024 – Apr 2025</span>
-        </div>
-        <div class="entry-sub">Toshiba R&amp;D · Advisor: Dr. Kalidas Yeturu</div>
-        <ul>
-          <li>Evaluated LLM code generation on HumanEval and APPS, analyzing Pass@1–20 metrics and prompt sensitivity to assess functional correctness.</li>
-          <li>Built automated Python evaluation pipelines to run generated code, extract HumanEval test cases, and categorize errors, enabling reproducible benchmarking across models.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= EDUCATION ================= -->
-    <section id="education">
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">B.Tech. in Computer Science and Engineering</span>
-          <span class="entry-date">2022 – 2026</span>
-        </div>
-        <div class="entry-sub">Indian Institute of Technology, Tirupati · CGPA: 9.04 / 10.00</div>
-      </div>
-      <div class="entry">
-        <div class="entry-head">
-          <span class="entry-title">Senior Secondary (Class XII)</span>
-          <span class="entry-date">2022</span>
-        </div>
-        <div class="entry-sub">CBSE Board · Percentage: 95.0%</div>
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section id="skills">
-      <h2>Technical Skills</h2>
-      <dl class="skills">
-        <dt>Languages</dt><dd>Python, C/C++, Java, SQL, JavaScript, Kotlin</dd>
-        <dt>ML &amp; RL</dt><dd>PyTorch, NumPy, Pandas, scikit-learn, Gymnasium, MiniGrid, PDDLGym</dd>
-        <dt>Tools &amp; Platforms</dt><dd>Linux, Git, LaTeX, Jupyter Notebook, Google Colab</dd>
-        <dt>Web Development</dt><dd>React, React Native, Next.js, Node.js, Spring Boot, REST APIs</dd>
-      </dl>
     </section>
   </main>
 
